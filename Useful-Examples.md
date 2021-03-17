@@ -19,3 +19,26 @@ What I like about the platform:
 * Every community develop their own jargon and rules. Sometimes there are more than one subreddit for a topic which might have different "culture" and obligations.
 * Most of the "small" subreddits have pinpoint topics, so it feels like meeting with people.
 * AMA sessions can create bond between people asking question and people answering, through many topics they like and dislike commonly.
+
+
+2- [Boğaziçi Network](https://bogazici.network)
+
+Boğaziçi Network is a community with members of Boğaziçi University where professors, students and graduates gather and keep in touch with each other. As the name suggests, the platform is aimed at creating network with other Boun members. Signup and login are needed in order to access all the features the platform offers.
+
+After logging in, we can see everyone signed up, so signing up also acts as following every other person in here. There is a main shared feed where everyone has read and write access, where you can look at or post content. There is also a shared photos section with albums mostly from graduations and graduate gatherings, which is also accessible by everyone by default. 
+
+In the events section, we can see events coming up which are organized by the university institutions such as BÜMED, Kariyer Merkezi etc. One can look up events and register if they like.
+
+In groups section, on can join or create a group. These group have their separate feeds and photos/albums, so they can have more focused posts and content.
+
+There are also jobs listed where anyone can see and apply. These jobs may be found via another platform, however it is possible to make connections while applying through the Boğaziçi Network. The jobs are mostly posted by graduates, so you can check their profile or even message them if you want to. So it is easier to establish network, whether it is a job application or not. 
+Some members also offer mentorship, or just provide guidance to people with specific needs. These mentorship can also provide a strong bond and network connections, which - like stated above - is the main goal for this platform. 
+
+Apart from the features the platform offers, there seems to be no filtering, sorting or tagging features for the posts in feeds. The last posted content appears on top. This affects the convenience to access knowledge in an obstructing way, however the main aspect of this website is not providing such knowledge. 
+
+What I like about the platform:
+
+* Boğaziçi community 
+* The community sharing a single common feed, whereas they can join/create group for more focused feeds.
+* Seems like it is more convenient to reach out to people through the platform than other social media apps. 
+* After signing up, you can access or reach out to everyone, which makes being a member of the university is all you need - the main common value. 
