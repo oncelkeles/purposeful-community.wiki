@@ -20,6 +20,7 @@ What I like about the platform:
 * Most of the "small" subreddits have pinpoint topics, so it feels like meeting with people.
 * AMA sessions can create bond between people asking question and people answering, through many topics they like and dislike commonly.
 
+***
 
 2- [Boğaziçi Network](https://bogazici.network)
 
