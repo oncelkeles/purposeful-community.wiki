@@ -42,4 +42,26 @@ What I like about the platform:
 * Boğaziçi community 
 * The community sharing a single common feed, whereas they can join/create group for more focused feeds.
 * Seems like it is more convenient to reach out to people through the platform than other social media apps. 
-* After signing up, you can access or reach out to everyone, which makes being a member of the university is all you need - the main common value. 
+* After signing up, you can access or reach out to everyone, which makes being a member of the university is all you need - the main common value.
+
+
+3- [Dev.to](https://dev.to) 
+
+Dev.to is a community with developers from various countries.The main purpose of this website is create a network between developers and share their knowledges with each other from social topics to advanced technologies and code related works. Users can access some data as a Guest yet, posting and participating to discussions and other user based features require signup- signin.
+
+After logging in we can see the features such as posts, podcasts, listings etc. Posts can be filtered Feed Week,Month,Year,Infinity,Latest and also it uses a tag system to distinguish the topics. Listings includes job offers, mentor searchs, people willing to work and sends their experiences and resumes etc. The job channel is a two sided way. For example a user can look for a job and share to the companies, other users working at companies. Posts can be saved in order to read and learn later. Posts can be shared with various channels like whatsApp, linkedIn etc. 
+
+Podcasts are streams that people share their knowledges on different subjects. For example you can learn DevOps process from scratch with many series of streams. You can ask spesific questions to the tutor and discuss interesting details and new developments of these DevOps products.
+
+Videos are like podcasts except they are not live. 
+
+There are events that is organized by either users or companies that provide information related to their business products.
+
+
+A few features that I liked the most on this website are can be listed below:
+
+* There is a tag system for events, posts so peaople can spesify what they want to see. Whats the best is, you can weight the tags so that, you can manage. For example if you follow #nodejs, #python , #kubernetes etc. and measure to have nodejs has a tag weight : 5, you will see more nodejs related posts than the others. You can reduce a tag to negative to focus on your current needs. 
+
+* There is a code of conduct that shows how this network should be used (Ground rules). 
+
+* A badge system for users , which makes people interact more with the network members to win badges. 
