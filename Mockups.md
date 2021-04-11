@@ -14,17 +14,19 @@ User Type: User
 
 3- After his search is completed he checks the posts tab and sees an Event called "Pancake Swap" He clicks and views the details.
 
+![SearchResult](https://user-images.githubusercontent.com/25746169/114300919-136ed000-9acb-11eb-98d2-c2adf89f371c.png)
+
 ![Event](https://user-images.githubusercontent.com/25746169/114300518-5d56b680-9ac9-11eb-835d-278382f8858c.png)
 
 4- He likes the post that Tokenomics community is provided. He wants to check out the community. He goes back from the event details to Search Results and clicks the Tokenomics. 
 
-![Community](https://user-images.githubusercontent.com/25746169/114300566-9ee76180-9ac9-11eb-8cea-3c8ef6abe5e6.png)
+![Community](https://user-images.githubusercontent.com/25746169/114300966-4a44e600-9acb-11eb-807b-9c672f6a1b87.png)
 
 5- After he is surfing around the community(posts, events), he wants to subscribe the community to hear more from them anbd create his own posts and share his expertise with the community. He hits subscribe button.
 
 ![Subscription](https://user-images.githubusercontent.com/25746169/114300625-e7068400-9ac9-11eb-9c89-a71cc1ecf93b.png)
 
-6- After a dinner he opens the app and sees his subscription request is approved. He decides to create a post
+6- After a dinner break he opens the app and sees his subscription request is approved. He decides to create a post
 
 ![AfterSubscription](https://user-images.githubusercontent.com/25746169/114300666-13220500-9aca-11eb-803e-30680d1e35aa.png)
 
