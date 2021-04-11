@@ -47,12 +47,12 @@ User Type: User
 
 # Scenario 2
 
-## Cansu Özçoban: Rewviewing Literature
+## Cansu Özçoban: Reviewing Literature
 
 <img align="right" width="400" height="200" src="https://www.udc.edu/wp-content/uploads/2019/01/Grad-Student.jpg">
 
 ### Persona
-Cansu is 25 years old. She is preparing her thesis for her master degree in Boğaziçi University. She is doing research on the relationship between societies and music. She wants to gather any information she can find. She is already a user of Bounity, so she decides to look for articles about the topic on the platform. When she does the search, she finds out that the articles are scattered across multiple communities. In order to put them together in one place, she decides to create a new community. Then she creates a new post as named Article and posts the articles she found in different communities under this new community as Article posts.
+Cansu is 25 years old. She is preparing her thesis for her master degree in Boğaziçi University. She is doing research on the relationship between societies and music. She wants to gather any information she can find. She is already a user of Bunity, so she decides to look for articles about the topic on the platform. When she does the search, she finds out that the articles are scattered across multiple communities. In order to put them together in one place, she decides to create a new community. Then she creates a new post as named Article and posts the articles she found in different communities under this new community as Article posts.
 
 ### Preconditions
 * She is already registered to the platform.
@@ -63,6 +63,7 @@ Cansu is 25 years old. She is preparing her thesis for her master degree in Boğ
 * She creates a new community called “sociolomusic”.
 * She creates a new post type with the privilege of being an organizer of the community.
 * She creates a new post using her newly created post type.
+
 
 1- She opens the app.
 
@@ -100,3 +101,57 @@ Cansu is 25 years old. She is preparing her thesis for her master degree in Boğ
 9- Her new post appears on the community feed page.
 
 ![Community feed](https://user-images.githubusercontent.com/31131763/114320000-88b6c100-9b1c-11eb-9bd7-0ef37d40360b.png)
+
+
+# Scenario 3
+
+## Alican Kıralı: Pickle Track
+
+<img align="right" width="400" height="200" src="https://st4.depositphotos.com/33200684/41456/i/450/depositphotos_414569700-stock-photo-caucasian-man-college-student-glasses.jpg">
+
+### Persona
+Alican is 21 years old. He is a student at Boğaziçi University. He is living at Hisarüstü. He likes eating good food, but he is a bit picky with his taste. He wants to know if German styled pickles available in local shops. He is already a member and organizer of foodcholics/ in Bunity. He decides to create a post where he and others can track the pickles’ availability in such local shops. He creates a new post type for his needs. After a while when he visits one of the local shops, he updates the availability accordingly.
+
+
+### Preconditions
+* He is already a registered user.
+* He is already a member and an organizer of the foodcholics/ community
+
+### Actions
+* He opens the app.
+* He opens his communities. Selects foodcholics/.
+* He creates a new post type.
+* He creates a new post with the newly created post type where the values can be updated.
+* He updates the post after going to Carrefour.
+
+
+1- He opens the app.
+
+![App](https://user-images.githubusercontent.com/31131763/114320499-d3393d00-9b1e-11eb-8448-641c82b8e83d.png)
+
+2- He switches to My Communities tab. Then opens foodcholics/ .
+
+![Communities](https://user-images.githubusercontent.com/31131763/114320502-d5030080-9b1e-11eb-9ace-ed61957942d1.png)
+![foodcholics](https://user-images.githubusercontent.com/31131763/114320507-d7fdf100-9b1e-11eb-8d1c-fafd9d2e9e3e.png)
+
+3- He clicks "Create New Post". Then proceeds with creating new post type called Availability.
+
+![New Post](https://user-images.githubusercontent.com/31131763/114320509-d92f1e00-9b1e-11eb-8208-f91332bedf9e.png)
+![New Post Type](https://user-images.githubusercontent.com/31131763/114320513-da604b00-9b1e-11eb-8de0-8a5b83620fe5.png)
+
+4- Then he is redirected to post creation page.
+
+![New Post vol2](https://user-images.githubusercontent.com/31131763/114320516-db917800-9b1e-11eb-928f-ca1ed18ef652.png)
+
+5- He creates a new post with type Availability.
+
+![New Availability Post](https://user-images.githubusercontent.com/31131763/114320522-ddf3d200-9b1e-11eb-9579-6ff1cf1b4734.png)
+![Map](https://user-images.githubusercontent.com/31131763/114320524-df24ff00-9b1e-11eb-9d6b-c2b5ee4302d7.png)
+
+6- He is redirected to the community page again.
+
+![Community page](https://user-images.githubusercontent.com/31131763/114320528-e0562c00-9b1e-11eb-9dba-ade9ead2f292.png)
+
+7- After visiting the store, he opens the post again to update the availability.
+
+![Update post](https://user-images.githubusercontent.com/31131763/114320529-e0eec280-9b1e-11eb-81a7-e7d8e47fb8f1.png)
