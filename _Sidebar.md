@@ -4,7 +4,7 @@
 
 * [Requirements](https://github.com/oncelkeles/purposeful-community/wiki/Requirements)
 * [Use Cases](https://github.com/oncelkeles/purposeful-community/wiki/Use-Cases)
-* [Mockups](https://github.com/oncelkeles/purposeful-community/wiki/Mockups)
+* [Mockups & Scenarios](https://github.com/oncelkeles/purposeful-community/wiki/Mockups)
 
 
 ---
