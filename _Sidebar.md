@@ -14,6 +14,7 @@
 </p>
 
 * [Useful Examples](https://github.com/oncelkeles/purposeful-community/wiki/useful-examples)
+* [UI-Schema Examples](https://github.com/oncelkeles/purposeful-community/wiki/ui-sceham)
 
 ---
 <p align="center">
