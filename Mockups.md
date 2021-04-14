@@ -52,7 +52,7 @@ User Type: User
 <img align="right" width="400" height="200" src="https://www.udc.edu/wp-content/uploads/2019/01/Grad-Student.jpg">
 
 ### Persona
-Cansu is 25 years old. She is preparing her thesis for her master degree in Boğaziçi University. She is doing research on the relationship between societies and music. She wants to gather any information she can find. She is already a user of Bunity, so she decides to look for articles about the topic on the platform. When she does the search, she finds out that the articles are scattered across multiple communities. In order to put them together in one place, she decides to create a new community. Then she creates a new post as named Article and posts the articles she found in different communities under this new community as Article posts.
+Cansu is 25 years old. She is preparing her thesis for her master degree in Boğaziçi University. She is doing research on the relationship between societies and music. She wants to gather any information she can find. She is already a user of Bunity, so she decides to look for articles about the topic on the platform. When she does the search, she finds out that the articles are scattered across multiple communities. In order to put them together in one place, she decides to create a new community. She first creates a new post type called Author in order to use it in the second post type she creates, called Article. Then, she first posts an Author and then posts an Artic under this new community as Article posts.
 
 ### Preconditions
 * She is already registered to the platform.
@@ -61,8 +61,8 @@ Cansu is 25 years old. She is preparing her thesis for her master degree in Boğ
 * She opens the app.
 * She searches “müzik ve toplum”. By default, the search returns posts. Then she looks for communities related to the search.
 * She creates a new community called “sociolomusic”.
-* She creates a new post type with the privilege of being an organizer of the community.
-* She creates a new post using her newly created post type.
+* She creates two new post type with the privilege of being an organizer of the community.
+* She creates one new post using each newly created post type.
 
 
 1- She opens the app.
