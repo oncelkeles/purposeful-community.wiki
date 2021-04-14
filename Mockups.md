@@ -104,7 +104,11 @@ Cansu is 25 years old. She is preparing her thesis for her master degree in Boğ
 
 10- She creates a new post using the second post type she created called Article.
 
-![Community feed](https://user-images.githubusercontent.com/31131763/114320000-88b6c100-9b1c-11eb-9bd7-0ef37d40360b.png)
+![Community feed](https://user-images.githubusercontent.com/31131763/114749890-16342400-9d5c-11eb-8a21-f680998d3785.png)
+
+11- Then is redirected to the community's feed page where the new post is seen.
+
+![Final Feed](https://user-images.githubusercontent.com/31131763/114750051-3a900080-9d5c-11eb-8583-2f23d97e2380.png)
 
 
 # Scenario 3
