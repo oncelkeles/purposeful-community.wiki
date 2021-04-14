@@ -98,11 +98,11 @@ Cansu is 25 years old. She is preparing her thesis for her master degree in Boğ
 
 ![New post type 2](https://user-images.githubusercontent.com/31131763/114748544-b5581c00-9d5a-11eb-8ed6-098390a618a4.png)
 
-9- After creating the second post type, she creates a post using it.
+9- After creating the second post type, she is redirected to the post creation page again.
 
-![Create Post]()
+![Create Post](https://user-images.githubusercontent.com/31131763/114748868-00722f00-9d5b-11eb-92af-5499a01491b5.png)
 
-9- Her new post appears on the community feed page.
+10- She creates a new post using the second post type she created called Article.
 
 ![Community feed](https://user-images.githubusercontent.com/31131763/114320000-88b6c100-9b1c-11eb-9bd7-0ef37d40360b.png)
 
