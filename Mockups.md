@@ -71,7 +71,7 @@ Cansu is 25 years old. She is preparing her thesis for her master degree in Boğ
 
 2- She searches "müzik ve toplum". Then she switches to communinites at the results.
 
-![Search posts](https://user-images.githubusercontent.com/31131763/114319735-6cfeeb00-9b1b-11eb-8103-b06f98092db2.png)
+![Search posts](https://user-images.githubusercontent.com/31131763/114748036-2519d700-9d5a-11eb-9411-8c139a3e2d90.png)
 ![Search communities](https://user-images.githubusercontent.com/31131763/114319775-961f7b80-9b1b-11eb-8368-44cc376ca0e2.png)
 
 3- New community creation page opens after she clicks "Create New Community".
@@ -84,19 +84,23 @@ Cansu is 25 years old. She is preparing her thesis for her master degree in Boğ
 
 5- She clicks "Create New Post" and post creation page opens. Then she clicks on "Create New Post Type".
 
-![New post](https://user-images.githubusercontent.com/31131763/114319922-337aaf80-9b1c-11eb-9b54-5435115a059a.png)
+![New post](https://user-images.githubusercontent.com/31131763/114748189-54304880-9d5a-11eb-91f1-bd14475894fa.png)
 
 6- She creates the new type by adding properties and deciding their type.
 
-![New post type](https://user-images.githubusercontent.com/31131763/114319960-5b6a1300-9b1c-11eb-8f61-a9d33e5b897e.png)
+![New post type](https://user-images.githubusercontent.com/31131763/114748262-67431880-9d5a-11eb-8ff4-abd3d341b511.png)
 
 7- After creating type, she is redirected to the post creation page again.
 
-![New post vol2](https://user-images.githubusercontent.com/31131763/114319985-7ccaff00-9b1c-11eb-89b6-4a9b6dffc4b0.png)
+![New post vol2](https://user-images.githubusercontent.com/31131763/114748411-935e9980-9d5a-11eb-8038-0cd2ef5070b8.png)
 
-8- She creates a new post with the post type she just made.
+8- She creates a new post type using the post type she just made as a list.
 
-![Create post](https://user-images.githubusercontent.com/31131763/114319997-86546700-9b1c-11eb-9b5a-f22fd66eed0c.png)
+![New post type 2](https://user-images.githubusercontent.com/31131763/114748544-b5581c00-9d5a-11eb-8ed6-098390a618a4.png)
+
+9- After creating the second post type, she creates a post using it.
+
+![Create Post]()
 
 9- Her new post appears on the community feed page.
 
