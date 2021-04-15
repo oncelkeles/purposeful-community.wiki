@@ -25,5 +25,5 @@
 \- **Weekly Meetings** \-
 
 * [Meeting #1 (26.03.2021)](https://github.com/oncelkeles/purposeful-community/wiki/Meeting1)
-* [Meeting #2 (02.04.2021)](https://github.com/oncelkeles/purposeful-community/wiki/Meeting2)
+* [Meeting #2 (02.04.2021)](https://github.com/oncelkeles/purposeful-community/wiki/Meeting-%232)
 * [Meeting #3 (12.04.2021)](https://github.com/oncelkeles/purposeful-community/wiki/Meeting3)
