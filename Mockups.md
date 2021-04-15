@@ -154,8 +154,7 @@ Alican is 21 years old. He is a student at Boğaziçi University. He is living a
 3- He clicks "Create New Post". Then proceeds with creating new post type called Availability.
 
 ![New Post](https://user-images.githubusercontent.com/31131763/114752052-952a5c00-9d5e-11eb-8d0e-4fc58a5398e4.png)
-![New post type](https://user-images.githubusercontent.com/31131763/114826488-3d2c3d80-9dd0-11eb-99f0-ce8e460bea62.png)
-![New Post Type](https://user-images.githubusercontent.com/31131763/114320513-da604b00-9b1e-11eb-8de0-8a5b83620fe5.png)
+![New post type](https://user-images.githubusercontent.com/31131763/114827000-d22f3680-9dd0-11eb-96c0-167f4833d6e2.png)
 
 4- Then he is redirected to post creation page.
 
@@ -163,12 +162,13 @@ Alican is 21 years old. He is a student at Boğaziçi University. He is living a
 
 5- He creates a new post with type Availability.
 
-![New Availability Post](https://user-images.githubusercontent.com/31131763/114320522-ddf3d200-9b1e-11eb-9579-6ff1cf1b4734.png)
+![New Availability Post](https://user-images.githubusercontent.com/31131763/114827179-09054c80-9dd1-11eb-8657-c9ea4fe5b270.png)
+![Sensitivity](https://user-images.githubusercontent.com/31131763/114827280-26d2b180-9dd1-11eb-9203-0210aa1bc6cb.png)
 ![Map](https://user-images.githubusercontent.com/31131763/114320524-df24ff00-9b1e-11eb-9d6b-c2b5ee4302d7.png)
 
 6- He is redirected to the community page again.
 
-![Community page](https://user-images.githubusercontent.com/31131763/114320528-e0562c00-9b1e-11eb-9dba-ade9ead2f292.png)
+![Community page](https://user-images.githubusercontent.com/31131763/114827326-35b96400-9dd1-11eb-891b-1957b5f35dfe.png)
 
 7- After visiting the store, he opens the post again to update the availability.
 
