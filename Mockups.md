@@ -163,13 +163,19 @@ Alican is 21 years old. He is a student at Boğaziçi University. He is living a
 5- He creates a new post with type Availability.
 
 ![New Availability Post](https://user-images.githubusercontent.com/31131763/114827179-09054c80-9dd1-11eb-8657-c9ea4fe5b270.png)
+
+6- He configures the location sensitivity.
+
 ![Sensitivity](https://user-images.githubusercontent.com/31131763/114827280-26d2b180-9dd1-11eb-9203-0210aa1bc6cb.png)
+
+7- He then enters store information with geolocations on map
+
 ![Map](https://user-images.githubusercontent.com/31131763/114320524-df24ff00-9b1e-11eb-9d6b-c2b5ee4302d7.png)
 
-6- He is redirected to the community page again.
+8- After the post creation is complete, he is redirected to the community page again.
 
 ![Community page](https://user-images.githubusercontent.com/31131763/114827326-35b96400-9dd1-11eb-891b-1957b5f35dfe.png)
 
-7- After visiting the store, he opens the post again to update the availability.
+9- After visiting the store, he opens the post again to update the availability.
 
 ![Update post](https://user-images.githubusercontent.com/31131763/114320529-e0eec280-9b1e-11eb-81a7-e7d8e47fb8f1.png)
