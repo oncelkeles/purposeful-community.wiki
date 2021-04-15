@@ -154,11 +154,12 @@ Alican is 21 years old. He is a student at Boğaziçi University. He is living a
 3- He clicks "Create New Post". Then proceeds with creating new post type called Availability.
 
 ![New Post](https://user-images.githubusercontent.com/31131763/114752052-952a5c00-9d5e-11eb-8d0e-4fc58a5398e4.png)
+![New post type](https://user-images.githubusercontent.com/31131763/114826488-3d2c3d80-9dd0-11eb-99f0-ce8e460bea62.png)
 ![New Post Type](https://user-images.githubusercontent.com/31131763/114320513-da604b00-9b1e-11eb-8de0-8a5b83620fe5.png)
 
 4- Then he is redirected to post creation page.
 
-![New Post vol2](https://user-images.githubusercontent.com/31131763/114320516-db917800-9b1e-11eb-928f-ca1ed18ef652.png)
+![New Post vol2](https://user-images.githubusercontent.com/31131763/114826606-5b923900-9dd0-11eb-897d-80ed7fe36057.png)
 
 5- He creates a new post with type Availability.
 
