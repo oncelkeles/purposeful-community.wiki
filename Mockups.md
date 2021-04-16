@@ -16,7 +16,9 @@ User Type: User
 
 ![SearchResult](https://user-images.githubusercontent.com/25746169/114300919-136ed000-9acb-11eb-98d2-c2adf89f371c.png)
 
-![Event](https://user-images.githubusercontent.com/25746169/114300518-5d56b680-9ac9-11eb-835d-278382f8858c.png)
+
+![event](https://user-images.githubusercontent.com/25746169/115001396-44287e00-9eac-11eb-9253-d1fe6bf8a94e.png)
+
 
 4- He likes the post that Tokenomics community is provided. He wants to check out the community. He goes back from the event details to Search Results and clicks the Tokenomics. 
 
@@ -32,15 +34,15 @@ User Type: User
 
 7- He clicks the Create A Post button and sees there are multiple Post Types.
 
-![PostType](https://user-images.githubusercontent.com/25746169/114300681-31880080-9aca-11eb-919e-21b5b3d03609.png)
+![createpost](https://user-images.githubusercontent.com/25746169/115001059-06c3f080-9eac-11eb-92bc-86db4c912617.png)
 
 8- He decides to make a prediction. So he clicks the Create A Prediction on Custom Post Types and fills the form given to him with additional informations.
 
-![CreatePostPreview](https://user-images.githubusercontent.com/25746169/114300734-6dbb6100-9aca-11eb-9a9c-e3e2c85d6070.png)
+![prediction](https://user-images.githubusercontent.com/25746169/115001449-51456d00-9eac-11eb-9689-967001432259.png)
 
 9- After Emre hits the create button. He sees the post is created. 
 
-![Mypost](https://user-images.githubusercontent.com/25746169/114300770-8af02f80-9aca-11eb-868e-2078f253ecc5.png)
+![mypost](https://user-images.githubusercontent.com/25746169/115001606-79cd6700-9eac-11eb-9214-31bbf4cdce53.png)
 
 10- He says himself that "After a stressfull day for a white collar employee this was an entertaining experience!"
 
