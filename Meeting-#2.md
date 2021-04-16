@@ -1,5 +1,5 @@
 ## Meeting Information <br>
-**Meeting Date/Starting Time:** 02/04/2021, 17:00 Monday <br>
+**Meeting Date/Starting Time:** 02/04/2021, 17:00 Friday <br>
 **Meeting Location:** Zoom(online)
 
 ## Attendees
