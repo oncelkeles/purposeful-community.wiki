@@ -17,7 +17,7 @@
 ![create community](https://user-images.githubusercontent.com/31131763/116036218-07f4da80-a66f-11eb-8d52-d3fed449364a.png)
 
 ### 7.Create Post Type
-![create post type](https://user-images.githubusercontent.com/31131763/116036262-1511c980-a66f-11eb-8a4f-4def2c430cb1.png)
+![create post type](https://user-images.githubusercontent.com/31131763/116036444-64f09080-a66f-11eb-8116-d065d47a558f.png)
 
 ### 8.Create Post
 ![CreatePost](https://user-images.githubusercontent.com/25746169/115107396-4e617f80-9f73-11eb-95dd-4d2ed1842938.png)
