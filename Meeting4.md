@@ -25,5 +25,5 @@ Item | Notes |
 ## Action Items
 | Done? | Item | Responsible | Due Date |
 | ---- | ---- | ---- | ---- |
-| | 1-Sequence Diagram Review | Alperen, Öncel| 26/04/2021, 17.00 |
-| | 2-Demo Scripts for post type & post creation | Alperen, Öncel| 26/04/2021, 17.00 |
+| :heavy_check_mark: | 1-Sequence Diagram Review | Alperen, Öncel| 26/04/2021, 17.00 |
+| :heavy_check_mark: | 2-Demo Scripts for post type & post creation | Alperen, Öncel| 26/04/2021, 17.00 |
