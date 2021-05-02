@@ -20,7 +20,7 @@
 ![create post type](https://user-images.githubusercontent.com/31131763/116036524-82bdf580-a66f-11eb-9f0b-abf11417921e.png)
 
 ### 8.Create Post
-![createPost](https://user-images.githubusercontent.com/25746169/116053667-9c693800-a683-11eb-84b8-b17d85ec84ac.png)
+![createPost](https://user-images.githubusercontent.com/25746169/116810599-501f6b80-ab4d-11eb-9939-04f35257759c.png)
 
 ### 9.Create Comment
 ![createComment](https://user-images.githubusercontent.com/25746169/116053727-a8ed9080-a683-11eb-9c54-0bb0e4c60bef.png)
