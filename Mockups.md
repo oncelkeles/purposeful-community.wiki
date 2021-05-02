@@ -1,8 +1,22 @@
 # Scenario 1: Searching in the platform, join a community and create a post
 
-User: Emre Gürkan
-Platform: Mobile
-User Type: User
+## Emre Gürkan: Join a community and Create a Post.
+
+### Persona
+
+Emre is 28 years old. He is graduated from Boğaziçi University Economics.He is working at a corportate firm for financial consulting. After a workday, he logins the BoUnity platform and checks his feeds. Since he is curious about blockchains, he searches "altcoin" and checks the public posts about them.  After checking some posts and events he decides to check tokenomics platform out. He subscribes the community. He creates a new post.
+
+### Preconditions
+* He is already registered to the platform.
+
+### Actions
+* He opens the app.
+* He searches “altcoin”. By default, the search returns posts. Then he looks for communities related to the search.
+* He clicks the community “tokenomics”.
+* He clicks the events and posts in the community.
+* He creates a prediction post type post. He fills the form for the given post type and clicks create post.
+* He checks his own post.
+
 
 1- Our user Emre is graduated from Economics in Boğaziçi University came back to home from the work. He is interested with Coins which become popular recently around the World.He logs in the application providing his e-mail address and password. 
 
@@ -20,15 +34,15 @@ User Type: User
 ![event](https://user-images.githubusercontent.com/25746169/115001396-44287e00-9eac-11eb-9253-d1fe6bf8a94e.png)
 
 
-4- He likes the post that Tokenomics community is provided. He wants to check out the community. He goes back from the event details to Search Results and clicks the Tokenomics. 
+4- He wants to check out the community. He goes back from the event details to Search Results and clicks the Tokenomics. 
 
 ![Community](https://user-images.githubusercontent.com/25746169/114300966-4a44e600-9acb-11eb-807b-9c672f6a1b87.png)
 
-5- After he is surfing around the community(posts, events), he wants to subscribe the community to hear more from them anbd create his own posts and share his expertise with the community. He hits subscribe button.
+5- He wants to subscribe the community to hear more from them and create his own posts and share his expertise with the community. He hits subscribe button.
 
 ![Subscription](https://user-images.githubusercontent.com/25746169/114300625-e7068400-9ac9-11eb-9c89-a71cc1ecf93b.png)
 
-6- After a dinner break he opens the app and sees his subscription request is approved. He decides to create a post
+6- After his subscription request is approved. He decides to create a post
 
 ![AfterSubscription](https://user-images.githubusercontent.com/25746169/114300666-13220500-9aca-11eb-803e-30680d1e35aa.png)
 
@@ -44,14 +58,13 @@ User Type: User
 
 ![mypost](https://user-images.githubusercontent.com/25746169/115001606-79cd6700-9eac-11eb-9214-31bbf4cdce53.png)
 
-10- He says himself that "After a stressfull day for a white collar employee this was an entertaining experience!"
 
 
 # Scenario 2
 
 ## Cansu Özçoban: Reviewing Literature
 
-<img align="right" width="400" height="200" src="https://www.udc.edu/wp-content/uploads/2019/01/Grad-Student.jpg">
+<!--<img align="right" width="400" height="200" src="https://www.udc.edu/wp-content/uploads/2019/01/Grad-Student.jpg"> -->
 
 ### Persona
 Cansu is 25 years old. She is preparing her thesis for her master degree in Boğaziçi University. She is doing research on the relationship between societies and music. She wants to gather any information she can find. She is already a user of Bunity, so she decides to look for articles about the topic on the platform. When she does the search, she finds out that the articles are scattered across multiple communities. In order to put them together in one place, she decides to create a new community. She first creates a new post type called Author in order to use it in the second post type she creates, called Article. Then, she first posts an Author and then posts an Artic under this new community as Article posts.
@@ -126,7 +139,7 @@ Cansu is 25 years old. She is preparing her thesis for her master degree in Boğ
 
 ## Alican Kıralı: Pickle Track
 
-<img align="right" width="400" height="200" src="https://st4.depositphotos.com/33200684/41456/i/450/depositphotos_414569700-stock-photo-caucasian-man-college-student-glasses.jpg">
+<!--<img align="right" width="400" height="200" src="https://st4.depositphotos.com/33200684/41456/i/450/depositphotos_414569700-stock-photo-caucasian-man-college-student-glasses.jpg"> -->
 
 ### Persona
 Alican is 21 years old. He is a student at Boğaziçi University. He is living at Hisarüstü. He likes eating good food, but he is a bit picky with his taste. He wants to know if German styled pickles available in local shops. He is already a member and organizer of foodcholics/ in Bunity. He decides to create a post where he and others can track the pickles’ availability in such local shops. He creates a new post type for his needs. After a while when he visits one of the local shops, he updates the availability accordingly.
