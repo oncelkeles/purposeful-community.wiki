@@ -1,5 +1,7 @@
 # POC Post Representations
 
+Below are the examples for [mockup scenario 3](https://github.com/oncelkeles/purposeful-community/wiki/Mockups#scenario-3).
+
 * Post Representation:
 ```yaml
 {
