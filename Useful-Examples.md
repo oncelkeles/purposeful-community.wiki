@@ -4,7 +4,7 @@ Here, similar useful examples are listed. The examples can be somehow listed as 
 1- [Reddit](https://www.reddit.com/)
 
 Reddit is a platform where many sub categories(which are called subreddits) dedicated to an topic which can be more generic or very specific.
-People look up a topic they want to join or have a look at, where they can see posts related to the subreddit. The posts mostly do not have a definite distinction whether they are funny, knowledge providing or questions, other than they can be grouped under the subreddit topic. 
+People can look up a topic they want to join or have a look at, where they can see posts related to the subreddit. The posts mostly do not have a definite distinction whether they are funny, knowledge providing or question centric, other than they can be grouped under the subreddit topic. 
 
 People mostly remain anonymous, which is the default of the internet of course. However, people sometimes opt to expose themselves. There are also AMA(ask me anything) days which people can ask questions to regular users, or big names such as Elon Musk, Bill Gates, etc.
 
@@ -13,7 +13,7 @@ Each subreddit has its own rules and moderation, but also have to oblige to some
 The posts are listed in "Hot" order by default - can be thought as trending. They can also be sorted by new, rising or top posts. The top posts can also be listed as top posts in the last 24 hours, a week, a month, a year or all time.
 
 
-What I like about the platform:
+Bullet points about Reddit regarding the project scope:
 
 * There is a subreddit for almost every topic you want find, some being large and some being small.
 * Every community develop their own jargon and rules. Sometimes there are more than one subreddit for a topic which might have different "culture" and obligations.
@@ -26,18 +26,18 @@ What I like about the platform:
 
 Boğaziçi Network is a community with members of Boğaziçi University where professors, students and graduates gather and keep in touch with each other. As the name suggests, the platform is aimed at creating network with other Boun members. Signup and login are needed in order to access all the features the platform offers.
 
-After logging in, we can see everyone signed up, so signing up also acts as following every other person in here. There is a main shared feed where everyone has read and write access, where you can look at or post content. There is also a shared photos section with albums mostly from graduations and graduate gatherings, which is also accessible by everyone by default. 
+After logging in, one can see everyone signed up, so signing up also acts as following every other person in here. There is a main shared feed where everyone has read and write access, where you can look at or post content. There is also a shared photos section with albums mostly from graduations and graduate gatherings, which is also accessible by everyone by default. 
 
-In the events section, we can see events coming up which are organized by the university institutions such as BÜMED, Kariyer Merkezi etc. One can look up events and register if they like.
+In the events section, one can see the events coming up which are organized by the university institutions such as BÜMED, Kariyer Merkezi etc. One can look up events and register if they like.
 
 In groups section, on can join or create a group. These group have their separate feeds and photos/albums, so they can have more focused posts and content.
 
-There are also jobs listed where anyone can see and apply. These jobs may be found via another platform, however it is possible to make connections while applying through the Boğaziçi Network. The jobs are mostly posted by graduates, so you can check their profile or even message them if you want to. So it is easier to establish network, whether it is a job application or not. 
+There are also jobs listed where anyone can see and apply. These jobs may be found via another platform, however it is possible to make connections while applying through the Boğaziçi Network. The jobs are mostly posted by graduates, so one can check their profile or even message them if they want to. So it is easier to establish network, whether it is a job application or not. 
 Some members also offer mentorship, or just provide guidance to people with specific needs. These mentorship can also provide a strong bond and network connections, which - like stated above - is the main goal for this platform. 
 
 Apart from the features the platform offers, there seems to be no filtering, sorting or tagging features for the posts in feeds. The last posted content appears on top. This affects the convenience to access knowledge in an obstructing way, however the main aspect of this website is not providing such knowledge. 
 
-What I like about the platform:
+Bullet points about Reddit regarding the project scope:
 
 * Boğaziçi community 
 * The community sharing a single common feed, whereas they can join/create group for more focused feeds.
