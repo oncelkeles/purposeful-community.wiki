@@ -219,7 +219,7 @@ Below are the examples for [mockup scenario 3](https://github.com/oncelkeles/pur
                 "field": {
                     "@type": "PostTypeField",
                     "name": "Location Sensitivity",
-                  	"required": true,
+                    "required": true,
                     "editable": true,
                     "dataType": "GeoLocationArea"
                 }
@@ -230,11 +230,10 @@ Below are the examples for [mockup scenario 3](https://github.com/oncelkeles/pur
                 "field": {
                     "@type": "PostTypeField",
                     "name": "Stores",
-                  	"required": true,
+                    "required": true,
                     "editable": true,
-                  	"dataType": "List",
-                  	"listType": "Store"
-                  
+                    "dataType": "List",
+                    "listType": "Store"
                 }
             }
         ]
