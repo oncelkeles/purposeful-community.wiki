@@ -41,28 +41,39 @@
 * **1.1.5.6** Users shall be able to filter events by status, tags and start date.
 * **1.1.5.7** The search shall retrieve semantically similar results to the query according to the all information in people, tags and posts.
 
-#### 1.1.6 Posts
-* **1.1.6.1** Users shall be able to share posts.
-* **1.1.6.2** Posts shall be shared under at least 2 tags, at most 5 tags.
-* **1.1.6.3** Users shall be able to like posts.
-* **1.1.6.4** The number of likes shall be visible to all users.
-* **1.1.6.5** Users shall be able to save posts.
-* **1.1.6.6** Users shall be able to delete a post they published.
+#### 1.1.6 Community
+* **1.1.6.1** Users shall be able to create a new community.
+* **1.1.6.2** Users that create a community shall be an organizer.
+* **1.1.6.3** Members of a community shall be able to become an organizer upon acceptance by the organizers.
 
-#### 1.1.7 Events
-* **1.1.7.1** Users shall have an Events section.
-* **1.1.7.2** The events shall be listed chronologically according to their start dates by default.
-* **1.1.7.3** Users shall be able to view the events as a list which shows the event’s title, time, description, quota and number of people attending it.
-* **1.1.7.4** Users shall be able to create an event.
-* **1.1.7.5** An event shall have a title, description, quota, start date, duration, channel(online or IRL), location(if IRL), ticket price(free or state if not), registration/purchase link.
-* **1.1.7.6** Users shall be able to edit an event they posted.
-* **1.1.7.7** Users shall be able to delete an event they posted.
+#### 1.1.7 Post Types
+* **1.1.7.1** Users shall be able to create a new post type given that they are an organizer of a community.
+* **1.1.7.2** Post types can be used by any member of the community when creating a new post.
 
-#### 1.1.8. Comment
-* **1.1.8.1** Users shall be able to comment below posts.
-* **1.1.8.2** Users shall be able to comment below events.
-* **1.1.8.3** Users shall be able to delete comments.
 
-#### 1.1.9. Notification
-* **1.1.9.1** Users shall receive notifications from posts they share.
+#### 1.1.8 Posts
+* **1.1.8.1** Users shall be able to create and share posts with any posts type of the regarding community.
+* **1.1.8.2** Posts shall be shared under at least 2 tags, at most 5 tags.
+* **1.1.8.3** Users shall be able to like posts.
+* **1.1.8.4** The number of likes shall be visible to all users.
+* **1.1.8.5** Users shall be able to save posts.
+* **1.1.8.6** Users shall be able to delete a post they published.
+
+
+#### 1.1.9 Events
+* **1.1.9.1** Users shall have an Events section.
+* **1.1.9.2** The events shall be listed chronologically according to their start dates by default.
+* **1.1.9.3** Users shall be able to view the events as a list which shows the event’s title, time, description, quota and number of people attending it.
+* **1.1.9.4** Users shall be able to create an event.
+* **1.1.9.5** An event shall have a title, description, quota, start date, duration, channel(online or IRL), location(if IRL), ticket price(free or state if not), registration/purchase link.
+* **1.1.9.6** Users shall be able to edit an event they posted.
+* **1.1.9.7** Users shall be able to delete an event they posted.
+
+#### 1.1.10. Comment
+* **1.1.10.1** Users shall be able to comment below posts.
+* **1.1.10.2** Users shall be able to comment below events.
+* **1.1.10.3** Users shall be able to delete comments.
+
+#### 1.1.11. Notification
+* **1.1.11.1** Users shall receive notifications from posts they share.
 
