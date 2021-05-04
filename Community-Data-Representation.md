@@ -203,62 +203,38 @@ Below are the examples for [mockup scenario 3](https://github.com/oncelkeles/pur
                 }
             },
             {
-                "@type": "PostFieldItem",
+                "@type": "PostTypeFieldItem",
                 "position": 4,
                 "field": {
-                    "@type": "PostField",
+                    "@type": "PostTypeField",
                     "name": "Ingredient",
-                    "value": "Alman Tipi Turşu"
+                    "required": true,
+                    "editable": false,
+                    "dataType": "Text"
                 }
             },
             {
-                "@type": "PostFieldItem",
+                "@type": "PostTypeFieldItem",
                 "position": 5,
                 "field": {
-                    "@type": "PostField",
+                    "@type": "PostTypeField",
                     "name": "Location Sensitivity",
-                    "value": {
-                        "location": {
-                            "@type": "Place",
-                            "geo": {
-                                "@type": "GeoCircle",
-                                "geoMidpoint": {
-                                    "@type": "GeoCoordinates",
-                                    "latitude": "42.362757",
-                                    "longitude": "-71.087109"
-                                },
-                                "geoRadius": "50"
-                            }
-                        }
-                    }
+                  	"required": true,
+                    "editable": true,
+                    "dataType": "GeoLocationArea"
                 }
             },
             {
-                "@type": "PostFieldItem",
+                "@type": "PostTypeFieldItem",
                 "position": 6,
                 "field": {
-                    "@type": "PostField",
+                    "@type": "PostTypeField",
                     "name": "Stores",
-                    "value": {
-                        "@type": "ItemList",
-                        "numberOfItems": 1,
-                        "itemListElement": [{
-                            "@type": "ListItem",
-                            "position": 1,
-                            "item": {
-                                "@type": "Store",
-                                "value": {
-                                    "storeName": "Carrefour",
-                                    "stock": true,
-                                    "location": {
-                                        "@type": "GeoCoordinates",
-                                        "latitude": "40.75",
-                                        "longitude": "-71.087109"
-                                    }
-                                }
-                            }
-                        }]
-                    }
+                  	"required": true,
+                    "editable": true,
+                  	"dataType": "List",
+                  	"listType": "Store"
+                  
                 }
             }
         ]
