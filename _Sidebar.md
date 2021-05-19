@@ -30,4 +30,4 @@
 * [Meeting #2 (02.04.2021)](https://github.com/oncelkeles/purposeful-community/wiki/Meeting-%232)
 * [Meeting #3 (12.04.2021)](https://github.com/oncelkeles/purposeful-community/wiki/Meeting3)
 * [Meeting #4 (19.04.2021)](https://github.com/oncelkeles/purposeful-community/wiki/Meeting4)
-* [Meeting #7 (17.05.2021)](https://github.com/oncelkeles/purposeful-community/wiki/Meeting7)
+* [Meeting #6 (17.05.2021)](https://github.com/oncelkeles/purposeful-community/wiki/Meeting6)
