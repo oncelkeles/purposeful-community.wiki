@@ -18,6 +18,6 @@ Item | Description
 ## Action Items
 | Done? | Item | Responsible | Due Date |
 | ---- | ---- | ---- | ---- |
-|  | 1-Creating Issues & Milestones| Alperen, Öncel| 24/05/2021, 17.00 |
+| :heavy_check_mark: | 1-Creating Issues & Milestones| Alperen, Öncel| 24/05/2021, 17.00 |
 | :heavy_check_mark: | 2-Prototypes for Community, Post Type, Post Creation| Alperen, Öncel| 24/05/2021, 17.00 |
 |  | 3-Advanced Search(Tinkering) | Alperen, Öncel| 24/05/2021, 17.00 |
