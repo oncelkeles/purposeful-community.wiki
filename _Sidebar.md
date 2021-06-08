@@ -8,7 +8,7 @@
 * [Sequence Diagrams](https://github.com/oncelkeles/purposeful-community/wiki/Sequence-Diagrams)
 * [Community Data Representation](Community-Data-Representation)
 * [Overview Figure](Overview-Figure)
-* [JSONLD Object](JSONLD-Objects)
+* [JSONLD Objects](JSONLD-Objects)
 ---
 
 <p align="center">
