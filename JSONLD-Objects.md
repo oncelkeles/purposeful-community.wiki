@@ -1,17 +1,16 @@
 # JSONLD Objects
 The jsonld objects for community, community data type and community data can be found below
 
-* ###  community.jsonld
+* ###  communityDataType.jsonld
 ```yaml
 {
     "@context": {
       "oa": "http://www.w3.org/ns/oa#",
       "sc": "https://schema.org/",
-      "name": "sc:name",
+      "title": "sc:name",
       "description": "sc:description",
       "@id": "sc:url",
-      "tags": 
-      {
+      "tags": {
         "@type": "oa:tagging",
         "@container": "list"
       },
@@ -19,37 +18,55 @@ The jsonld objects for community, community data type and community data can be 
         "@type": "sc:Person",
         "@id": "sc:url"
       },
-      "members": {
-        "@type": "sc:Person",
-        "@id": "sc:url",
-        "@container": "list"
+      "geoLocation": "sc:Place",
+      "date": "sc:Date",
+      "text": "sc:Text",
+      "checked": "sc:Boolean",
+      "number": "sc:Number",
+      "select": {
+        "options": {
+          "@type": "sc:Text",
+          "@container": "list"
+        }
       },
-      "organizers": {
-        "@type": "sc:Person",
-        "@id": "sc:url",
-        "@container": "list"
-      },
-      "isPublic": "sc:Boolean",
       "cdt": "communityDataType.jsonld",
-      "cd": "communityData.jsonld",
-      "communityDataTypes": {
-        "@type": "cdt:communityDataTypeFields",
+      "communityDataTypeFields": {
+        "fieldName": "sc:Text",
+        "fieldType": {
+          "type": "Choice",
+          "items": [
+            {
+              "item": "cdt:geoLocation",
+            },
+            {
+              "item": "cdt:date",
+            },
+            {
+              "item": "cdt:text",
+            },
+            {
+              "item": "cdt:number",
+            },
+            {
+              "item": "cdt:select",
+            },
+            {
+              "item": "cdt:checked",
+            },
+          ] 
+        },
+        "fieldIsRequired": "sc:Boolean",
+        "fieldIsEditable": "sc:Boolean",
         "@container": "list"
       },
-      ///
-      "posts": {
-        "@type": "cd:Person",
-        "@id": "sc:url",
-        "@container": "list"
-      },
-      ///
       "createdAt": "sc:Date",
+      "updatedAt": "sc:Date",
     },
-    "type": "Community"
+    "type": "CommunityDataType"
   }
 ```
 
-* ### communityDataType.jsonld
+* ### community.jsonld
 ```yaml
 {
     "@context": {
