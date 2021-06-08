@@ -2,6 +2,7 @@
 The jsonld objects for community, community data type and community data can be found below
 
 * ###  community.jsonld
+```yaml
 {
     "@context": {
       "oa": "http://www.w3.org/ns/oa#",
@@ -46,8 +47,10 @@ The jsonld objects for community, community data type and community data can be 
     },
     "type": "Community"
   }
+```
 
 * ### communityDataType.jsonld
+```yaml
 {
     "@context": {
       "oa": "http://www.w3.org/ns/oa#",
@@ -93,8 +96,10 @@ The jsonld objects for community, community data type and community data can be 
     },
     "type": "CommunityDataType"
   }
+```
 
 * ### communityData.jsonld
+```yaml
 {
     "@context": {
       "oa": "http://www.w3.org/ns/oa#",
@@ -132,3 +137,4 @@ The jsonld objects for community, community data type and community data can be 
     },
     "type": "CommunityData"
   }
+```
