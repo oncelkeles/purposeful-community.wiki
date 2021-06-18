@@ -1,8 +1,8 @@
 # JSONLD Objects
 The .jsonld object are stored on the web. You can reach these files from the links below:
-[Community](http://soslab.cmpe.boun.edu.tr/ontologies/community.jsonld)
-[Community Data Type](http://soslab.cmpe.boun.edu.tr/ontologies/communityDataType.jsonld)
-[Community Data(post)](http://soslab.cmpe.boun.edu.tr/ontologies/communityData.jsonld)
+* [Community](http://soslab.cmpe.boun.edu.tr/ontologies/community.jsonld)
+* [Community Data Type](http://soslab.cmpe.boun.edu.tr/ontologies/communityDataType.jsonld)
+* [Community Data(post)](http://soslab.cmpe.boun.edu.tr/ontologies/communityData.jsonld)
 
 The jsonld objects for community, community data type and community data can be found below
 
