@@ -80,10 +80,11 @@ The jsonld objects for community, community data type and community data can be 
     "@context": {
       "oa": "http://www.w3.org/ns/oa#",
       "sc": "https://schema.org/",
-      "title": "sc:name",
+      "name": "sc:name",
       "description": "sc:description",
       "@id": "sc:url",
-      "tags": {
+      "tags": 
+      {
         "@type": "oa:tagging",
         "@container": "list"
       },
@@ -91,35 +92,32 @@ The jsonld objects for community, community data type and community data can be 
         "@type": "sc:Person",
         "@id": "sc:url"
       },
-      "geoLocation": "sc:Place",
-      "date": "sc:Date",
-      "text": "sc:Text",
-      "checked": "sc:Boolean",
+      "members": {
+        "@type": "sc:Person",
+        "@id": "sc:url",
+        "@container": "list"
+      },
+      "organizers": {
+        "@type": "sc:Person",
+        "@id": "sc:url",
+        "@container": "list"
+      },
+      "isPublic": "sc:Boolean",
       "cdt": "communityDataType.jsonld",
-      "communityDataTypeFields": {
-        "fieldName": "sc:Text",
-        "fieldType": {
-          "type": "Choice",
-          "items": [
-            {
-              "item": "pst:GeoLocation",
-            },
-            {
-              "item": "pst:Date",
-            },
-            {
-              "item": "pst:Text",
-            },
-          ] 
-        },
-        "fieldIsRequired": "sc:Boolean",
-        "fieldIsEditable": "sc:Boolean",
+      "cd": "communityData.jsonld",
+      "communityDataTypes": {
+        "@type": "cdt:communityDataTypeFields",
+        "@container": "list"
+      },
+      "posts": {
+        "@type": "cd:type",
+        "@id": "sc:url",
+        "id": "@id,"
         "@container": "list"
       },
       "createdAt": "sc:Date",
-      "updatedAt": "sc:Date",
     },
-    "type": "CommunityDataType"
+    "type": "Community"
   }
 ```
 
