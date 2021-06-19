@@ -58,6 +58,9 @@ The jsonld objects for community, community data type and community data can be 
             {
               "item": "cdt:checked",
             },
+            {
+              "item": "cdt:type",
+            }
           ] 
         },
         "fieldIsRequired": "sc:Boolean",
