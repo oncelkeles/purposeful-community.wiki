@@ -152,6 +152,32 @@ The jsonld objects for community, community data type and community data can be 
       "communityDataFields": {
         "label": "sc:name",
         "value": "sc:DataType",
+        "dataType": {
+          "type": "Choice",
+          "items": [
+            {
+              "item": "cdt:geoLocation",
+            },
+            {
+              "item": "cdt:date",
+            },
+            {
+              "item": "cdt:text",
+            },
+            {
+              "item": "cdt:number",
+            },
+            {
+              "item": "cdt:select",
+            },
+            {
+              "item": "cdt:checked",
+            },
+            {
+              "item": "cdt:type",
+            }
+          ] 
+        },
         "@container": "list"
       },
       "createdAt": "sc:Date",
