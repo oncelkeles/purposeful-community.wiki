@@ -209,26 +209,14 @@ snippt post
           "type": "Choice",
           "items": [
             {
-              "item": "cdt:geoLocation",
-            },
-            {
-              "item": "cdt:date",
-            },
-            {
               "item": "cdt:text",
-            },
-            {
-              "item": "cdt:number",
             },
             {
               "item": "cdt:select",
             },
             {
-              "item": "cdt:checked",
-            },
-            {
               "item": "cdt:type",
-            }
+            },...
           ] 
         },
         "@container": "list"
