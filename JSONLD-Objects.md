@@ -224,3 +224,37 @@ snippt post
     },
   }
 ```
+
+
+
+
+
+snppt data type
+* ###  communityDataType.jsonld
+```yaml
+{
+    "@context": {
+      "geoLocation": "sc:Place",
+      "date": "sc:Date",
+      "text": "sc:Text",
+      "checked": "sc:Boolean",
+      "number": "sc:Number",
+      "select": {
+        "options": {
+          "@type": "sc:Text",
+          "@container": "list"
+        }
+      },
+      "communityDataTypeFields": {
+        "fieldName": "sc:Text",
+        "fieldType": {
+          "type": "Choice",
+          "items": [...] 
+        },
+        "fieldIsRequired": "sc:Boolean",
+        "fieldIsEditable": "sc:Boolean",
+        "@container": "list"
+      },
+    },
+  }
+```
