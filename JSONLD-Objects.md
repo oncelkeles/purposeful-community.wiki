@@ -107,7 +107,7 @@ The jsonld objects for community, community data type and community data can be 
       "cdt": "communityDataType.jsonld",
       "cd": "communityData.jsonld",
       "communityDataTypes": {
-        "@type": "cdt:communityDataTypeFields",
+        "@type": "cdt:type",
         "@container": "list"
       },
       "posts": {
