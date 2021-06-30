@@ -105,11 +105,11 @@ The jsonld objects for community, community data type and community data can be 
       },
       "isPublic": "sc:Boolean",
       "cdt": "communityDataType.jsonld",
-      "cd": "communityData.jsonld",
       "communityDataTypes": {
         "@type": "cdt:type",
         "@container": "list"
       },
+      "cd": "communityData.jsonld",
       "posts": {
         "@type": "cd:type",
         "@id": "sc:url",
