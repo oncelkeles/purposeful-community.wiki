@@ -78,6 +78,7 @@ The jsonld objects for community, community data type and community data can be 
 ```yaml
 {
     "@context": {
+      "type": "Community",
       "oa": "http://www.w3.org/ns/oa#",
       "sc": "https://schema.org/",
       "name": "sc:name",
@@ -116,8 +117,7 @@ The jsonld objects for community, community data type and community data can be 
         "@container": "list"
       },
       "createdAt": "sc:Date",
-    },
-    "type": "Community"
+    }
   }
 ```
 
@@ -125,6 +125,7 @@ The jsonld objects for community, community data type and community data can be 
 ```yaml
 {
     "@context": {
+      "type": "CommunityData",
       "oa": "http://www.w3.org/ns/oa#",
       "sc": "https://schema.org/",
       "cdt": "communityDataType.jsonld",
@@ -183,8 +184,7 @@ The jsonld objects for community, community data type and community data can be 
       },
       "createdAt": "sc:Date",
       "updatedAt": "sc:Date",
-    },
-    "type": "CommunityData"
+    }
   }
 ```
 
@@ -197,6 +197,7 @@ snippt post
 {
     "@context": {
       ...
+      "type": "CommunityData",
       "communityDataType": {
         "@type": "cdt:type",
         "@id": "sc:url",
@@ -234,6 +235,7 @@ snppt data type
 ```yaml
 {
     "@context": {
+      "type": "CommunityDataType",
       "geoLocation": "sc:Place",
       "date": "sc:Date",
       "text": "sc:Text",
